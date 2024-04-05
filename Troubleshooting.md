@@ -146,7 +146,7 @@ class WinningLottoInformation {
 
 ### **Issue: ssh .pem 파일의 권한 문제**
 
-![Screenshot 2024-04-03 at 4.29.31 PM.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/129ea3b7-02ef-4e22-b3a3-88730328b2f3/558b6272-0847-4ff8-9f7b-afebc0ea300a/Screenshot_2024-04-03_at_4.29.31_PM.png)
+<img width="797" alt="Screenshot 2024-04-03 at 4 29 31 PM" src="https://github.com/BI-kotlin-in-action-2ND/HyeonminShin-LottoSpring/assets/39588815/79bece52-9e7a-4b54-b79d-3011fd1afd25">
 
 ssh로 Oracle Cloud 접속을 하려 하는데 키 파일 권한이 너무 열려있다는 에러다.
 
