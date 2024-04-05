@@ -6,3 +6,4 @@ Lotto Spring wiki에 오신 것을 환영합니다!
 
 ## 회고
 
+[Lotto Spring 회고 (Notion)](https://karatusss.notion.site/Lotto-Spring-9de3e3552332477eae655b84ff9f1352)
