@@ -1,8 +1,8 @@
 API 사용자가 겪을 수 있는 이슈들보다는 개발 과정에서 겪은 이슈들과 그 해결 과정에 초점을 맞추어 작성했다.
 
-## **Common Issues and Solutions**
+## Common Issues and Solutions
 
-### **Issue: *.jar file & *-plain.jar file**
+### Issue: *.jar file & *-plain.jar file
 
 **Solution**:
 
@@ -16,7 +16,7 @@ tasks.named<Jar>("jar") {
 ```
     
 
-### **Issue: @Scheduled 동작이 제대로 안됨**
+### Issue: @Scheduled 동작이 제대로 안됨
 
 - `WinningLottoInformation` class의 `round` 변수를 통제하기 위해서 Mutex를 걸어주는 작업을 했다.
 - 하지만, 로직 상에는 문제가 없는데도 불구하고 제대로 cron대로 생성되지 않는 문제점이 존재했다.
@@ -85,7 +85,7 @@ class WinningLottoInformation {
 
 - increaseRound() 내부의 lock을 없애준 다음, 전체 당첨 번호 생성 로직에 의존하게끔 만들었다.
 
-### **Issue: Service 안의 @Transactional 애노테이션 동작 이상**
+### Issue: Service 안의 @Transactional 애노테이션 동작 이상
 
 좀 더 빠른 로또 생성 처리를 위해 Kotlin의 coroutine을 도입했다. 문제는 @Transactional 애노테이션이 붙은 함수를 suspend 함수로 만들었을 때 발생했다. 트랜잭션이 종료되어 commit되고 난 이후 [[user.money](http://user.money/)](http://user.money) 정보를 dirty-checking으로 update 쿼리를 날려줄거라 예상했지만 그냥 종료되는 현상이 발생했다.
 
